@@ -1,0 +1,13 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.moonpaw.dashboard
+productName: MoonPaw Dashboard
+win:
+  target: nsis
+  icon: assets/logo.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+files: []
+electronVersion: 28.3.3
